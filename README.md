@@ -1,0 +1,1 @@
+Wisp is a cool looking bloom for UE, we made it for our game "Seclusion", although its not a plugin it won't work on an installed build, you need your own fork to integrate it if you want to use wisp, we may turn it into a plugin later though.
